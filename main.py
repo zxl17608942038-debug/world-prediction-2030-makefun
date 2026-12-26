@@ -6,7 +6,7 @@
 import os
 from pathlib import Path
 
-LINE = '2030 forecast: toilets will grade you, calendars will ghost meetings, and socks will finally unionize against dryers.'
+LINE = '2030: toilets will grade you, calendars will ghost meetings, and socks will unionize against dryers.'
 LIMIT = 180
 
 
