@@ -1,12 +1,12 @@
 #!/usr/bin/env python3
 """Funniest One-Line World Prediction for 2030 - one-liner for the make.fun bounty.
 
-2030 prediction: fridge judges leftovers, group chat has a bouncer, chargers still vanish.
+2030 prediction: toilets grade you, calendars ghost meetings, socks unionize against dryers.
 """
 import os
 from pathlib import Path
 
-LINE = 'In 2030, fridges will review your leftovers, group chats will hire bouncers, and chargers will still ghost you like socks.'
+LINE = '2030 forecast: toilets will grade you, calendars will ghost meetings, and socks will finally unionize against dryers.'
 LIMIT = 180
 
 
