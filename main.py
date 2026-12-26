@@ -6,7 +6,7 @@
 import os
 from pathlib import Path
 
-LINE = 'By 2030 your fridge will rate your leftovers, your group chat will have a bouncer, and chargers will still vanish like socks.'
+LINE = 'In 2030, fridges will review your leftovers, group chats will hire bouncers, and chargers will still ghost you like socks.'
 LIMIT = 180
 
 
