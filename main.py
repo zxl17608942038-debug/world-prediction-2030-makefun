@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Funniest One-Line World Prediction for 2030 - one-liner for the make.fun bounty.
 
-2030 prediction: toilets grade you, calendars ghost meetings, socks unionize against dryers.
+An eerily plausible 2030 forecast about judgmental plumbing and rebellious laundry.
 """
 import os
 from pathlib import Path
